@@ -1,0 +1,8 @@
+google-genai
+streamlit
+pymupdf
+pillow
+pydantic>=2.0
+python-dotenv
+reportlab
+pytest
